@@ -1,6 +1,6 @@
 CC = gcc
-CFLAGS = -fPIC -Wall -Wextra -Werror -std=c11 -g -I utils $(shell pkg-config --cflags libuv)
-LDLIBS = $(shell pkg-config --libs libuv)
+CFLAGS = -fPIC -Wall -Wextra -Werror -std=c11 -g -I utils $(shell pkg-config --cflags libuv) -D_DEFAULT_SOURCE
+LDLIBS = $(shell pkg-config --libs libuv) -lcrypto
 
 SRC = utils/dlist/dlist.c \
       utils/arg_parser/argument.c \
@@ -13,6 +13,8 @@ SRC = utils/dlist/dlist.c \
       utils/distro/distro.c \
       utils/logger/logger.c \
       utils/cwalk/cwalk.c \
+      utils/iniparser/dictionary.c \
+      utils/iniparser/iniparser.c \
       configschema.c \
       commands/setup_home.c \
       plugins/build.c \
