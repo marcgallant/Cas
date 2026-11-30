@@ -2,7 +2,6 @@
 #define PLUGINS_H
 
 #include <arg_parser/parser.h>
-
 #include <stdlib.h>
 
 Parser *build_parser_init(void);

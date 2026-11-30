@@ -4,7 +4,8 @@
 #include <hash_map/hash_map.h>
 #include <hash_set/hash_set.h>
 
-typedef enum {
+typedef enum
+{
     GITHUB_ACTIONS,
     GITLAB_CI,
     VSCODE_REMOTE_CONTAINERS,
@@ -13,7 +14,8 @@ typedef enum {
 
 const char *managed_env_to_str(ManagedEnvironment);
 
-typedef struct {
+typedef struct
+{
     const char *kas_work_dir;
     const char *kas_build_dir;
     const char *kas_repo_ref_dir;
